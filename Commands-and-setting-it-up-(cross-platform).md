@@ -10,11 +10,11 @@ The script here will run automated backups--you'll need to make some simple modi
 
 1. Install [duplicacy](https://duplicacy.com) and add it to your path.  The windows version will let you specify a specific path for the executable--the Linux version assumes the binary is called `duplicacy` and is in the `PATH` of the user executing the script.  
 2. Modify script with your own backup destinations, log file paths, duplicacy executable (if applicable), etc.
-3. Open an account with a cloud backup provider (this document assumes Backblaze b2), if you want cloud backups.  Full disclosure:  I own stock in Backblaze, but I was using them long before they were public.  
-4. Initialize the backup locations per this document
-5. Configure secrets.  For Linux users, this is covered in the Linux-specific documentation.  Run a backup manually per this document, if using encryption (the first time you run a backup for a location you're asked to type your encryption key--after that it's saved in the duplicacy config folder)
-6. Create a Windows scheduled task or a cron job (Linux) to run at some interval with appropriate privileges.  For Windows this usually means running as an "elevated" admin to take advantage of the Volume Shadow copy Service (VSS).  VSS doesn't exist on Linux so the script must simply execute as a user with access to the folders being backed up and any necessary secrets.  
-7. If you're backing up a user profile on Windows, see the "filter" section below.  
+3. Open an account with a cloud backup provider (this document assumes Backblaze b2), if you want cloud backups.  (Full disclosure:  I own stock in Backblaze, but I was using them long before they were publicly traded).  
+4. Initialize the backup locations per this document.  
+5. Configure secrets.  For Linux users, secrets are covered in the Linux-specific documentation.  For Windows, run a backup manually per this document, if using encryption.  This will save the password in the duplicacy config folder (_only for Windows_).  
+6. Create a scheduled task (Windows) or a cron job (Linux) to run at some interval with appropriate privileges.  For Windows this usually means running as an "elevated" admin to take advantage of the Volume Shadow Copy Service (VSS).  VSS doesn't exist on Linux so the script must simply execute as a user with access to the folders being backed up and any necessary secrets.  
+7. If you're backing up a user profile on Windows, see the "filter" section below.  There is no Linux filter at this time.  
 
 These are "plug and chug" instructions for making encrypted backups to a local folder, and then copying those to a cloud storage provider.  The examples below are for Windows--for Linux, the only difference will be the form of your file paths, no need for the `-VSS` switch, and secret handling.  
 
