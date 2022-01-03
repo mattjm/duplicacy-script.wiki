@@ -3,10 +3,11 @@
 This is a document about setting up and running duplicacy for automated backups to local and cloud destinations on Windows and Linux.  
 
 There is some platform-specific advice on the following wiki pages:
-[[Linux Backup Script]|Linux Backup Script]]
+[[Linux Backup Script|Linux Backup Script]]
+
 [[Windows Backup Script|Windows Backup Script]]
 
-The script here will run automated backups--you'll need to make some simple modifications to it.  The tasks you need to do are:
+The script here will run automated backups--you'll need to make some simple modifications to it.  The tasks are:
 
 1. Install [duplicacy](https://duplicacy.com) and add it to your path.  The windows version will let you specify a specific path for the executable--the Linux version assumes the binary is called `duplicacy` and is in the `PATH` of the user executing the script.  
 2. Modify script with your own backup destinations, log file paths, duplicacy executable (if applicable), etc.
