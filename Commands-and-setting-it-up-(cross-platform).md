@@ -3,8 +3,8 @@
 This is a document about setting up and running duplicacy for automated backups to local and cloud destinations on Windows and Linux.  
 
 There is some platform-specific advice on the following wiki pages:
-[Linux Backup Script](Linux Backup Script)
-[Windows Backup Script](Windows Backup Script)
+[[Linux Backup Script]|Linux Backup Script]]
+[[Windows Backup Script|Windows Backup Script]]
 
 The script here will run automated backups--you'll need to make some simple modifications to it.  The tasks you need to do are:
 
