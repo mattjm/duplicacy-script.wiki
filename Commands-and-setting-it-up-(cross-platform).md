@@ -64,7 +64,7 @@ duplicacy copy -to b2 -threads 10
 (copies local storage to b2)
 
 
-## To backup
+## To Back Up
 
 The script will handle this, but it's good to be able to run a manual backup and to understand what's happening
 
