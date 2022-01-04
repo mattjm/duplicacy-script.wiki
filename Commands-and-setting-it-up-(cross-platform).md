@@ -36,6 +36,8 @@ This will:
 * set the backup destination to \N:\_duplicacy_backup
 * encrypt the backups with the password you specify
 
+_write down the backup name_ (e.g. `local_C`).  You'll need this when you want to do a restore, and it's non-trivial to figure it out from the backup data in the backup destination (I don't know how to find it, and I'm not sure if it can be done).  
+
 ### Remote Backup
 
 (this step assumes you've already set up a local backup per the above instructions)
@@ -102,13 +104,11 @@ The following statements will, roughly:
 * keep 1 snapshot a day for the last week
 
 ```
-duplicacy prune -keep 0:365 -keep 30:30 -keep 7:7
+duplicacy prune -keep 0:366 -keep 30:30 -keep 7:7
 duplicacy prune -keep 0:365 -keep 30:30 -keep 7:7 -storage b2
 duplicacy prune
 duplicacy prune -storage b2
 ```
-
-(UPDATE:  This appears to actually keep one backup a day for the last 30 days)
 
 The pruning process collects things to be deleted on the first run, and then actually deletes them when it's run again (the "fossil" collection and deletion process is complex and covered in the duplicacy official documentation and forums). 
 
