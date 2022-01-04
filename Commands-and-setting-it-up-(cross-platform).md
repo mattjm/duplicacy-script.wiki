@@ -44,9 +44,8 @@ This will:
 
 ```
 cd c:\users\myuser
-duplicacy add -copy default b2 local_C b2://duplicacybucket1234 -e
+duplicacy add b2 local_C b2://duplicacybucket1234 -e -copy default
 ```
-
 (you'll be prompted for your backblaze B2 credentials)
 
 This will:
