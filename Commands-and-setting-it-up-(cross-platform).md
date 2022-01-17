@@ -36,7 +36,7 @@ This will:
 * set the backup destination to \N:\_duplicacy_backup
 * encrypt the backups with the password you specify
 
-***write down the backup name*** (e.g. `local_C`).  You'll need this when you want to do a restore, and it's non-trivial to figure it out from the backup data in the backup destination (I don't know how to find it, and I'm not sure if it can be done).  
+***write down the backup name*** (e.g. `local_C`).  You'll need this when you want to do a restore.  If you lose/forget it, you can use the `duplicacy info` command to find out the names of backups in the storage.  e.g. `duplicacy info N:\_duplicacy_backup`
 
 ### Remote Backup
 
